@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const instance = axios.create({
-  baseURL: "http://localhost:2999/api",
+  baseURL: "https://instagram-oozp.onrender.com/api",
   headers: {
     "Content-Type": "application/json"
     
